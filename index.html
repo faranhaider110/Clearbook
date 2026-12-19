@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clearbook (Hisaab) — Offline Expense Tracker</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      margin: 0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .card {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 36px 28px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .badge {
+      display: inline-block;
+      background: #238636;
+      color: #fff;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    p { color: #8b949e; line-height: 1.6; }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #2f81f7;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .btn:hover { background: #1f6feb; }
+    .features {
+      text-align: left;
+      margin-top: 28px;
+      border-top: 1px solid #30363d;
+      padding-top: 20px;
+    }
+    .features li { margin-bottom: 8px; color: #c9d1d9; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">100% Offline &amp; Encrypted</span>
+    <h1>Clearbook (Hisaab)</h1>
+    <p>An offline Android expense tracker that reads bank SMS and banking-app notifications, parses transactions on-device, and stores them securely with SQLCipher encryption.</p>
+
+    <a class="btn" href="https://github.com/faranhaider110/Clearbook/releases/latest">Download APK (Latest Release)</a>
+
+    <div class="features">
+      <ul>
+        <li>No INTERNET permission — your data never leaves your phone</li>
+        <li>Auto-parses amount, debit/credit, merchant, and category</li>
+        <li>Smart deduplication for SMS + push notifications</li>
+        <li>Built with Jetpack Compose, Room &amp; SQLCipher</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
