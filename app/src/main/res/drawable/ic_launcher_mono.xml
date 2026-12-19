@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Themed icon: one colour; the bars, arrow and clasp dot are cut out of the wallet -->
+    <group android:scaleX="0.82" android:scaleY="0.82" android:pivotX="54" android:pivotY="56">
+        <group android:rotation="-7" android:pivotX="50" android:pivotY="40">
+            <path android:fillColor="#FFFFFFFF" android:pathData="M36,26h30a5,5 0,0 1,5,5v18a5,5 0,0 1,-5,5h-30a5,5 0,0 1,-5,-5v-18a5,5 0,0 1,5,-5z"/>
+        </group>
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M34,38h40a12,12 0,0 1,12,12v24a12,12 0,0 1,-12,12h-40a12,12 0,0 1,-12,-12v-24a12,12 0,0 1,12,-12z M30,71h6v11h-6z M40,65h6v17h-6z M50,59h6v23h-6z M77.2,65a3.4,3.4 0,1 0,6.8 0a3.4,3.4 0,1 0,-6.8 0"/>
+    </group>
+</vector>
